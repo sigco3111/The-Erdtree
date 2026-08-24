@@ -60,7 +60,7 @@ resources.on('loaded', () => {
   gameInstance = new Game(document.getElementById('three'), resources, isDebugMode);
 
   // Initialize audio with the loaded music path
-  audioManager.init('/assets/music/jungle-forest-wildlife-background-music-326441.mp3');
+  audioManager.init(`${import.meta.env.BASE_URL}assets/music/jungle-forest-wildlife-background-music-326441.mp3`);
   
   // Connect intro sequence to audio manager
   if (gameInstance && gameInstance.world && gameInstance.world.introSequence) {

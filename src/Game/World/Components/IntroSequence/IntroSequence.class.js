@@ -119,7 +119,7 @@ export default class IntroSequence {
   }
 
   setupAudio() {
-    this.audio = new Audio('/assets/music/ElevenLabs_2026-01-29T12_08_10_Nigel Graves - Mysterious, Deep Narrator_pvc_sp94_s50_sb75_se0_b_m2.mp3');
+    this.audio = new Audio(`${import.meta.env.BASE_URL}assets/music/ElevenLabs_2026-01-29T12_08_10_Nigel Graves - Mysterious, Deep Narrator_pvc_sp94_s50_sb75_se0_b_m2.mp3`);
     this.audio.volume = 0.7;
     
     this.audio.addEventListener('timeupdate', () => {

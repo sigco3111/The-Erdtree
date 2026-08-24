@@ -110,7 +110,7 @@ export default class ResourceLoader extends EventEmitter {
 
     // Draco‐compression for glTF‑compressed
     const dracoLoader = new DRACOLoader();
-    dracoLoader.setDecoderPath('/draco/');
+    dracoLoader.setDecoderPath(`${import.meta.env.BASE_URL}draco/`);
     this.loaders.dracoLoader = dracoLoader;
 
     // glTF loaders
