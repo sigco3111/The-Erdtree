@@ -62,7 +62,7 @@ export default class Renderer {
       'toneMapping',
       {
         options: this.toneMappingOptions,
-        label: 'Tone Mapping',
+        label: '톤 매핑',
         onChange: (toneMappingType) => {
           this.rendererInstance.toneMapping = toneMappingType;
         },

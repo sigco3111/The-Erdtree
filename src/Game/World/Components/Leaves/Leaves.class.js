@@ -104,13 +104,13 @@ export default class LeavesMaterial {
   }
 
   initTweakPane() {
-    const folder = 'Leaves Material';
+    const folder = '잎사귀 재질';
 
     this.debug.add(
       this.params,
       'baseColor',
       {
-        label: 'Base Color',
+        label: '기본 색상',
         onChange: (v) => {
           this.material.uniforms.uBaseColor.value.set(v);
         },
@@ -122,7 +122,7 @@ export default class LeavesMaterial {
       this.params,
       'tipColor',
       {
-        label: 'Tip Color',
+        label: '끝 색상',
         onChange: (v) => {
           this.material.uniforms.uTipColor.value.set(v);
         },
@@ -134,7 +134,7 @@ export default class LeavesMaterial {
       this.params,
       'backlitColor',
       {
-        label: 'Backlit Color',
+        label: '역광 색상',
         onChange: (v) => {
           this.material.uniforms.uBacklitColor.value.set(v);
         },
@@ -146,7 +146,7 @@ export default class LeavesMaterial {
       this.params,
       'shadowColor',
       {
-        label: 'Shadow Color',
+        label: '그림자 색상',
         onChange: (v) => {
           this.material.uniforms.uShadowColor.value.set(v);
         },
@@ -158,7 +158,7 @@ export default class LeavesMaterial {
       this.params,
       'emissiveStrength',
       {
-        label: 'Emissive Strength',
+        label: '발광 강도',
         min: 0,
         max: 2,
         step: 0.05,
@@ -173,7 +173,7 @@ export default class LeavesMaterial {
       this.params,
       'translucency',
       {
-        label: 'Translucency',
+        label: '반투명도',
         min: 0,
         max: 3,
         step: 0.1,
@@ -188,7 +188,7 @@ export default class LeavesMaterial {
       this.params,
       'colorVariation',
       {
-        label: 'Color Variation',
+        label: '색상 변화',
         min: 0,
         max: 1,
         step: 0.05,
@@ -203,7 +203,7 @@ export default class LeavesMaterial {
       this.params,
       'glowIntensity',
       {
-        label: 'Glow Intensity',
+        label: '글로우 강도',
         min: 0,
         max: 2,
         step: 0.1,
@@ -218,7 +218,7 @@ export default class LeavesMaterial {
       this.params,
       'fresnelPower',
       {
-        label: 'Fresnel Power',
+        label: '프레넬 지수',
         min: 0.5,
         max: 5,
         step: 0.1,
@@ -233,7 +233,7 @@ export default class LeavesMaterial {
       this.params,
       'subsurfaceDistortion',
       {
-        label: 'Subsurface Distortion',
+        label: '표면하 왜곡',
         min: 0,
         max: 1,
         step: 0.05,
@@ -248,7 +248,7 @@ export default class LeavesMaterial {
       this.params,
       'subsurfacePower',
       {
-        label: 'Subsurface Power',
+        label: '표면하 지수',
         min: 1,
         max: 10,
         step: 0.5,
@@ -263,7 +263,7 @@ export default class LeavesMaterial {
       this.params,
       'subsurfaceScale',
       {
-        label: 'Subsurface Scale',
+        label: '표면하 스케일',
         min: 0,
         max: 3,
         step: 0.1,
@@ -278,7 +278,7 @@ export default class LeavesMaterial {
       this.params,
       'ambientStrength',
       {
-        label: 'Ambient Strength',
+        label: '환경광 강도',
         min: 0,
         max: 1,
         step: 0.05,
@@ -293,7 +293,7 @@ export default class LeavesMaterial {
       this.params,
       'wrapLighting',
       {
-        label: 'Wrap Lighting',
+        label: '랩 라이팅',
         min: 0,
         max: 1,
         step: 0.05,
@@ -308,7 +308,7 @@ export default class LeavesMaterial {
       this.params,
       'lightDirectionX',
       {
-        label: 'Light Dir X',
+        label: '광원 방향 X',
         min: -1,
         max: 1,
         step: 0.1,
@@ -323,7 +323,7 @@ export default class LeavesMaterial {
       this.params,
       'lightDirectionY',
       {
-        label: 'Light Dir Y',
+        label: '광원 방향 Y',
         min: -1,
         max: 1,
         step: 0.1,
@@ -338,7 +338,7 @@ export default class LeavesMaterial {
       this.params,
       'lightDirectionZ',
       {
-        label: 'Light Dir Z',
+        label: '광원 방향 Z',
         min: -1,
         max: 1,
         step: 0.1,
@@ -354,7 +354,7 @@ export default class LeavesMaterial {
       this.params,
       'windStrength',
       {
-        label: 'Wind Strength',
+        label: '바람 강도',
         min: 0,
         max: 2,
         step: 0.05,
@@ -369,7 +369,7 @@ export default class LeavesMaterial {
       this.params,
       'windSpeed',
       {
-        label: 'Wind Speed',
+        label: '바람 속도',
         min: 0,
         max: 3,
         step: 0.1,
@@ -384,7 +384,7 @@ export default class LeavesMaterial {
       this.params,
       'gustStrength',
       {
-        label: 'Gust Strength',
+        label: '돌풍 강도',
         min: 0,
         max: 1,
         step: 0.05,
@@ -399,7 +399,7 @@ export default class LeavesMaterial {
       this.params,
       'gustFrequency',
       {
-        label: 'Gust Frequency',
+        label: '돌풍 빈도',
         min: 0,
         max: 2,
         step: 0.1,
@@ -414,7 +414,7 @@ export default class LeavesMaterial {
       this.params,
       'swayVariation',
       {
-        label: 'Sway Variation',
+        label: '흔들림 변화',
         min: 0,
         max: 2,
         step: 0.1,

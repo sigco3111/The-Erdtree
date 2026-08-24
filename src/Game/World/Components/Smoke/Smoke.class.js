@@ -182,7 +182,7 @@ export default class Smoke {
         min: 0,
         max: 1,
         step: 0.01,
-        label: 'Opacity',
+        label: '불투명도',
         onChange: (v) => {
           this.smokeMaterial.opacity = v;
         },
@@ -197,7 +197,7 @@ export default class Smoke {
         min: 0.1,
         max: 2,
         step: 0.1,
-        label: 'Plane Size',
+        label: '평면 크기',
         onChange: () => {
           this.recreateDome();
         },
@@ -208,7 +208,7 @@ export default class Smoke {
     this.debug.add(
       this.smokeMaterial,
       'color',
-      { color: true, label: 'Color' },
+      { color: true, label: '색상' },
       'Smoke',
     );
 
@@ -219,7 +219,7 @@ export default class Smoke {
         min: -10,
         max: 20,
         step: 0.5,
-        label: 'Y Offset',
+        label: 'Y 오프셋',
         onChange: () => {
           this.recreateDome();
         },
@@ -234,7 +234,7 @@ export default class Smoke {
         min: 5,
         max: 50,
         step: 1,
-        label: 'Random Range',
+        label: '무작위 범위',
         onChange: () => {
           this.recreateDome();
         },
@@ -249,7 +249,7 @@ export default class Smoke {
         min: 0,
         max: 0.005,
         step: 0.0001,
-        label: 'Floating Speed',
+        label: '부유 속도',
         onChange: (v) => {
           this.particles.forEach((p) => (p.floatingSpeed = MATH.random() * v));
         },
@@ -264,7 +264,7 @@ export default class Smoke {
         min: 0,
         max: 0.01,
         step: 0.0001,
-        label: 'Rotation Speed',
+        label: '회전 속도',
         onChange: (v) => {
           this.particles.forEach(
             (p) =>
@@ -282,7 +282,7 @@ export default class Smoke {
         min: 0,
         max: 5,
         step: 0.1,
-        label: 'Floating Amplitude',
+        label: '부유 진폭',
         onChange: (v) => {
           this.particles.forEach(
             (p) => (p.floatingAmplitude = 0.5 + MATH.random() * v),

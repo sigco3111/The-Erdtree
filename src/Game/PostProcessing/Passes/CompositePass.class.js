@@ -114,13 +114,13 @@ export default class CompositePass {
   }
 
   initTweakPane() {
-    const folder = 'Composite';
+    const folder = '합성';
 
     this.debug.add(
       this.params,
       'bloomEnabled',
       {
-        label: 'Bloom Enabled',
+        label: '블룸 사용',
         onChange: (v) => {
           this.combinedMaterial.uniforms.bloomEnabled.value = v;
         },
@@ -132,7 +132,7 @@ export default class CompositePass {
       this.params,
       'glowEnabled',
       {
-        label: 'Glow Enabled',
+        label: '글로우 사용',
         onChange: (v) => {
           this.combinedMaterial.uniforms.glowEnabled.value = v;
         },
@@ -144,7 +144,7 @@ export default class CompositePass {
       this.params,
       'glowSamples',
       {
-        label: 'Glow Samples',
+        label: '글로우 샘플 수',
         min: 4,
         max: 64,
         step: 4,
@@ -159,7 +159,7 @@ export default class CompositePass {
       this.colorParams,
       'color',
       {
-        label: 'Glow Color',
+        label: '글로우 색상',
         color: true,
         onChange: (v) => {
           const color = new THREE.Color(v);

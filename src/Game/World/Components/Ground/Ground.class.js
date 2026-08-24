@@ -85,13 +85,13 @@ export default class Ground {
   }
 
   initTweakPane() {
-    const folder = 'Ground';
+    const folder = '지면';
 
     this.debug.add(
       this.params,
       'visible',
       {
-        label: 'Visible',
+        label: '표시',
         onChange: (v) => {
           this.mesh.visible = v;
         },
@@ -103,7 +103,7 @@ export default class Ground {
       this.params,
       'positionY',
       {
-        label: 'Position Y',
+        label: '위치 Y',
         min: -5,
         max: 5,
         step: 0.1,
@@ -118,7 +118,7 @@ export default class Ground {
       this.params,
       'textureRepeat',
       {
-        label: 'Texture Repeat',
+        label: '텍스처 반복',
         min: 1,
         max: 200,
         step: 1,
@@ -142,7 +142,7 @@ export default class Ground {
       this.params,
       'roughness',
       {
-        label: 'Roughness',
+        label: '거칠기',
         min: 0,
         max: 1,
         step: 0.01,
@@ -157,7 +157,7 @@ export default class Ground {
       this.params,
       'metalness',
       {
-        label: 'Metalness',
+        label: '금속성',
         min: 0,
         max: 1,
         step: 0.01,
@@ -172,7 +172,7 @@ export default class Ground {
       this.params,
       'color',
       {
-        label: 'Color Tint',
+        label: '색상 틴트',
         color: true,
         onChange: (v) => {
           this.material.color.set(v);
@@ -185,7 +185,7 @@ export default class Ground {
       this.params,
       'receiveShadow',
       {
-        label: 'Receive Shadow',
+        label: '그림자 받기',
         onChange: (v) => {
           this.mesh.receiveShadow = v;
         },

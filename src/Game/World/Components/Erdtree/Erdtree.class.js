@@ -384,13 +384,13 @@ export default class Erdtree {
   }
 
   initTweakPane() {
-    const folder = 'Erdtree';
+    const folder = '세계수';
 
     this.debug.add(
       this.params,
       'scale',
       {
-        label: 'Scale',
+        label: '크기',
         min: 0.1,
         max: 5,
         step: 0.1,
@@ -405,7 +405,7 @@ export default class Erdtree {
       this.params,
       'positionX',
       {
-        label: 'Position X',
+        label: '위치 X',
         min: -10,
         max: 10,
         step: 0.1,
@@ -420,7 +420,7 @@ export default class Erdtree {
       this.params,
       'positionY',
       {
-        label: 'Position Y',
+        label: '위치 Y',
         min: -5,
         max: 5,
         step: 0.1,
@@ -435,7 +435,7 @@ export default class Erdtree {
       this.params,
       'positionZ',
       {
-        label: 'Position Z',
+        label: '위치 Z',
         min: -10,
         max: 10,
         step: 0.1,
@@ -450,7 +450,7 @@ export default class Erdtree {
       this.params,
       'rotationY',
       {
-        label: 'Rotation Y',
+        label: 'Y 회전',
         min: 0,
         max: 6.28,
         step: 0.01,
@@ -465,7 +465,7 @@ export default class Erdtree {
       this.params,
       'baseColor',
       {
-        label: 'Base Color',
+        label: '기본 색상',
         onChange: (v) => {
           this.shaderMaterial.uniforms.uBaseColor.value.set(v);
         },
@@ -477,7 +477,7 @@ export default class Erdtree {
       this.params,
       'fresnelColor',
       {
-        label: 'Fresnel Color',
+        label: '프레넬 색상',
         onChange: (v) => {
           this.shaderMaterial.uniforms.uFresnelColor.value.set(v);
         },
@@ -489,7 +489,7 @@ export default class Erdtree {
       this.params,
       'fresnelPower',
       {
-        label: 'Fresnel Power',
+        label: '프레넬 지수',
         min: 0.1,
         max: 10,
         step: 0.1,
@@ -504,7 +504,7 @@ export default class Erdtree {
       this.params,
       'fresnelIntensity',
       {
-        label: 'Fresnel Intensity',
+        label: '프레넬 강도',
         min: 0,
         max: 3,
         step: 0.1,
@@ -519,7 +519,7 @@ export default class Erdtree {
       this.params,
       'trunkFadeStart',
       {
-        label: 'Trunk Fade Start',
+        label: '줄기 페이드 시작',
         min: -5,
         max: 5,
         step: 0.1,
@@ -534,7 +534,7 @@ export default class Erdtree {
       this.params,
       'trunkFadeEnd',
       {
-        label: 'Trunk Fade End',
+        label: '줄기 페이드 끝',
         min: -5,
         max: 5,
         step: 0.1,
@@ -549,7 +549,7 @@ export default class Erdtree {
       this.params,
       'trunkOpacity',
       {
-        label: 'Trunk Opacity',
+        label: '줄기 불투명도',
         min: 0,
         max: 1,
         step: 0.05,
@@ -564,7 +564,7 @@ export default class Erdtree {
       this.params,
       'glowIntensity',
       {
-        label: 'Glow Intensity',
+        label: '글로우 강도',
         min: 0,
         max: 3,
         step: 0.1,
@@ -580,7 +580,7 @@ export default class Erdtree {
       this.params,
       'leafCount',
       {
-        label: 'Leaf Count',
+        label: '잎 개수',
         min: 0,
         max: 2000,
         step: 50,
@@ -595,7 +595,7 @@ export default class Erdtree {
       this.params,
       'leafScale',
       {
-        label: 'Leaf Scale',
+        label: '잎 크기',
         min: 0.05,
         max: 0.5,
         step: 0.01,
@@ -610,7 +610,7 @@ export default class Erdtree {
       this.params,
       'leafMinHeight',
       {
-        label: 'Leaf Min Height',
+        label: '잎 최소 높이',
         min: -1,
         max: 3,
         step: 0.1,
@@ -625,7 +625,7 @@ export default class Erdtree {
       this.params,
       'leafRandomness',
       {
-        label: 'Leaf Randomness',
+        label: '잎 무작위성',
         min: 0,
         max: 1,
         step: 0.05,
@@ -640,7 +640,7 @@ export default class Erdtree {
       this.params,
       'leafNormalOffset',
       {
-        label: 'Leaf Normal Offset',
+        label: '잎 노멀 오프셋',
         min: 0,
         max: 0.5,
         step: 0.01,
@@ -655,7 +655,7 @@ export default class Erdtree {
       this.params,
       'leafRadialBias',
       {
-        label: 'Leaf Radial Bias',
+        label: '잎 방사형 편향',
         min: 0.1,
         max: 2,
         step: 0.1,

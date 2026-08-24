@@ -166,13 +166,13 @@ export default class Camera {
   }
 
   initTweakPane() {
-    const folder = 'Camera';
+    const folder = '카메라';
 
     this.debug.add(
       this.params,
       'fov',
       {
-        label: 'FOV',
+        label: '시야각(FOV)',
         min: 10,
         max: 120,
         step: 1,
@@ -188,7 +188,7 @@ export default class Camera {
       this.cameraInstance.position,
       'x',
       {
-        label: 'Position X',
+        label: '위치 X',
         min: -20,
         max: 20,
         step: 0.1,
@@ -200,7 +200,7 @@ export default class Camera {
       this.cameraInstance.position,
       'y',
       {
-        label: 'Position Y',
+        label: '위치 Y',
         min: -10,
         max: 15,
         step: 0.1,
@@ -212,7 +212,7 @@ export default class Camera {
       this.cameraInstance.position,
       'z',
       {
-        label: 'Position Z',
+        label: '위치 Z',
         min: -20,
         max: 20,
         step: 0.1,
@@ -224,7 +224,7 @@ export default class Camera {
       this.controls.target,
       'x',
       {
-        label: 'Target X',
+        label: '타겟 X',
         min: -10,
         max: 10,
         step: 0.1,
@@ -236,7 +236,7 @@ export default class Camera {
       this.controls.target,
       'y',
       {
-        label: 'Target Y',
+        label: '타겟 Y',
         min: -5,
         max: 10,
         step: 0.1,
@@ -248,7 +248,7 @@ export default class Camera {
       this.controls.target,
       'z',
       {
-        label: 'Target Z',
+        label: '타겟 Z',
         min: -10,
         max: 10,
         step: 0.1,
@@ -260,7 +260,7 @@ export default class Camera {
       this.controls,
       'autoRotate',
       {
-        label: 'Auto Rotate',
+        label: '자동 회전',
       },
       folder,
     );
@@ -269,7 +269,7 @@ export default class Camera {
       this.controls,
       'autoRotateSpeed',
       {
-        label: 'Rotate Speed',
+        label: '회전 속도',
         min: 0.1,
         max: 2,
         step: 0.1,
@@ -281,7 +281,7 @@ export default class Camera {
       this.controls,
       'enableDamping',
       {
-        label: 'Damping',
+        label: '댐핑',
       },
       folder,
     );
@@ -290,7 +290,7 @@ export default class Camera {
       this.controls,
       'dampingFactor',
       {
-        label: 'Damping Factor',
+        label: '댐핑 계수',
         min: 0.01,
         max: 0.3,
         step: 0.01,

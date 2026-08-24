@@ -85,13 +85,13 @@ export default class FlowfieldParticles {
   }
 
   initTweakPane() {
-    const folder = 'Flowfield Particles';
+    const folder = '흐름장 입자';
 
     this.debug.add(
       this.params,
       'flowfieldEnabled',
       {
-        label: 'Flowfield Enabled',
+        label: '흐름장 사용',
         onChange: (v) => {
           if (this.flowfieldSystem?.particleSystem) {
             this.flowfieldSystem.particleSystem.visible = v;
@@ -105,7 +105,7 @@ export default class FlowfieldParticles {
       this.params,
       'sparkleEnabled',
       {
-        label: 'Sparkle Enabled',
+        label: '반짝임 사용',
         onChange: (v) => {
           if (this.sparkleSystem?.sparkles) {
             this.sparkleSystem.sparkles.visible = v;
@@ -119,7 +119,7 @@ export default class FlowfieldParticles {
       this.params,
       'flowfieldInfluence',
       {
-        label: 'Influence',
+        label: '영향력',
         min: 0,
         max: 1,
         step: 0.05,
@@ -136,7 +136,7 @@ export default class FlowfieldParticles {
       this.params,
       'flowfieldStrength',
       {
-        label: 'Strength',
+        label: '강도',
         min: 0,
         max: 2,
         step: 0.05,
@@ -153,7 +153,7 @@ export default class FlowfieldParticles {
       this.params,
       'flowfieldFrequency',
       {
-        label: 'Frequency',
+        label: '주파수',
         min: 0.1,
         max: 3,
         step: 0.1,
@@ -170,7 +170,7 @@ export default class FlowfieldParticles {
       this.params,
       'flowfieldSize',
       {
-        label: 'Flowfield Size',
+        label: '흐름장 크기',
         min: 1,
         max: 20,
         step: 0.5,
@@ -187,7 +187,7 @@ export default class FlowfieldParticles {
       this.params,
       'sparkleSize',
       {
-        label: 'Sparkle Size',
+        label: '반짝임 크기',
         min: 0.5,
         max: 5,
         step: 0.1,
@@ -204,7 +204,7 @@ export default class FlowfieldParticles {
       this.params,
       'flowfieldColor1',
       {
-        label: 'Flowfield Color 1',
+        label: '흐름장 색상 1',
         onChange: (v) => {
           if (this.flowfieldSystem) {
             this.flowfieldSystem.getMaterial().uniforms.uColor1.value.set(v);
@@ -218,7 +218,7 @@ export default class FlowfieldParticles {
       this.params,
       'flowfieldColor2',
       {
-        label: 'Flowfield Color 2',
+        label: '흐름장 색상 2',
         onChange: (v) => {
           if (this.flowfieldSystem) {
             this.flowfieldSystem.getMaterial().uniforms.uColor2.value.set(v);
@@ -232,7 +232,7 @@ export default class FlowfieldParticles {
       this.params,
       'flowfieldColor3',
       {
-        label: 'Flowfield Color 3',
+        label: '흐름장 색상 3',
         onChange: (v) => {
           if (this.flowfieldSystem) {
             this.flowfieldSystem.getMaterial().uniforms.uColor3.value.set(v);
@@ -246,7 +246,7 @@ export default class FlowfieldParticles {
       this.params,
       'sparkleColor',
       {
-        label: 'Sparkle Color',
+        label: '반짝임 색상',
         onChange: (v) => {
           if (this.sparkleSystem) {
             this.sparkleSystem.material.uniforms.uColor.value.set(v);
@@ -258,7 +258,7 @@ export default class FlowfieldParticles {
 
     this.debug.addButton(
       {
-        title: 'Regenerate Particles',
+        title: '입자 재생성',
         onClick: () => {
           this.regenerateParticles();
         },

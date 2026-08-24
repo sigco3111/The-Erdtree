@@ -80,13 +80,13 @@ export default class Godrays {
   update() {}
 
   initTweakPane() {
-    const folder = 'Godrays';
+    const folder = '신의 광선';
 
     this.debug.add(
       this.params,
       'rotationSpeed',
       {
-        label: 'Rotation Speed',
+        label: '회전 속도',
         min: 0,
         max: 2,
         step: 0.01,
@@ -98,7 +98,7 @@ export default class Godrays {
       this.params,
       'rotationX',
       {
-        label: 'Rotation X',
+        label: 'X 회전',
         min: 0,
         max: Math.PI * 2,
         step: 0.01,
@@ -113,7 +113,7 @@ export default class Godrays {
       this.params,
       'rotationY',
       {
-        label: 'Rotation Y',
+        label: 'Y 회전',
         min: 0,
         max: Math.PI * 2,
         step: 0.01,
@@ -128,7 +128,7 @@ export default class Godrays {
       this.params,
       'rotationZ',
       {
-        label: 'Rotation Z',
+        label: 'Z 회전',
         min: 0,
         max: Math.PI * 2,
         step: 0.01,
@@ -143,7 +143,7 @@ export default class Godrays {
       this.params,
       'tile',
       {
-        label: 'Tile',
+        label: '타일',
         min: 1,
         max: 20,
         step: 1,
@@ -158,7 +158,7 @@ export default class Godrays {
       this.params,
       'cutoff',
       {
-        label: 'Cutoff',
+        label: '컷오프',
         min: 0,
         max: 1,
         step: 0.01,
@@ -173,7 +173,7 @@ export default class Godrays {
       this.params,
       'feather',
       {
-        label: 'Feather',
+        label: '페더',
         min: 0,
         max: 0.2,
         step: 0.001,
@@ -188,7 +188,7 @@ export default class Godrays {
       this.sourceMesh.position,
       'y',
       {
-        label: 'Height',
+        label: '높이',
         min: 0,
         max: 3,
         step: 0.01,
@@ -203,7 +203,7 @@ export default class Godrays {
       this.colorParams,
       'color',
       {
-        label: 'Color',
+        label: '색상',
         color: true,
         onChange: (v) => {
           const color = new THREE.Color(v);

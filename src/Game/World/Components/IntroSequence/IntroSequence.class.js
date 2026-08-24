@@ -8,25 +8,25 @@ export default class IntroSequence {
     
     // Caption timings synchronized with the narration (in seconds)
     this.captions = [
-      { start: 0, end: 2.5, text: "The fallen leaves tell a story." },
-      { start: 2.5, end: 4.5, text: "The Great Elden Ring was shattered." },
-      { start: 4.5, end: 6.5, text: "In our home across the fog." },
-      { start: 6.5, end: 8.5, text: "The lands between." },
-      { start: 8.5, end: 13.5, text: "Now, Queen Marika the Eternal is nowhere to be found," },
-      { start: 13.5, end: 19.0, text: "and in the night of the black knives, Godwyn the Golden was first to perish." },
-      { start: 19.0, end: 25, text: "Soon, Marika's offspring, the demigods all, claimed the shards of the Elden Ring." },
-      { start: 25, end: 29, text: "The mad taint of their newfound strength triggered the shattering." },
-      { start: 29, end: 35, text: "A war from which no lord arose—a war leading to abandonment by the greater will." },
-      { start: 35, end: 41, text: "Arise now, ye tarnished, ye dead, yet live." },
-      { start: 41, end: 43, text: "The call of a long-lost race speaks to us all." },
-      { start: 43, end: 47, text: "Hoarah Loux, chieftain of the badlands." },
-      { start: 47, end: 49, text: "The ever-brilliant Goldmask." },
-      { start: 49, end: 51, text: "Fia, the deathbed companion." },
-      { start: 51, end: 53, text: "The loathsome Dung Eater." },
-      { start: 53, end: 57, text: "And Sir Gideon Ofnir, the all-knowing...." },
-      { start: 57, end: 62, text: "And one other, whom grace would again bless, a tarnished of no renown." },
-      { start: 62, end: 68, text: "Cross the fog to the lands between, to stand before the Elden Ring..." },
-      { start: 68, end: 71, text: "and become the Elden Lord." }
+      { start: 0, end: 2.5, text: "낙엽이 이야기를 전하노라." },
+      { start: 2.5, end: 4.5, text: "위대한 엘든링이 산산조각 났다." },
+      { start: 4.5, end: 6.5, text: "안개의 저 너머, 우리의 고향에서." },
+      { start: 6.5, end: 8.5, text: "그 땅은, '랜드 비트윈'." },
+      { start: 8.5, end: 13.5, text: "이제 영원한 여왕 마리카의 모습은 어디에도 없고," },
+      { start: 13.5, end: 19.0, text: "검은 칼날의 밤에, 황금의 고드윈이 먼저 쓰러졌다." },
+      { start: 19.0, end: 25, text: "곧, 마리카의 자손들이 — 신들의 피가 흐르는 Demi-God들이 — 엘든링의 파편을 차지했다." },
+      { start: 25, end: 29, text: "새로 얻은 힘의 광기가 산산조각을 촉발했다." },
+      { start: 29, end: 35, text: "어떤 군주도 등장하지 못한 전쟁 — 위대한 의지에 의해 버림받은 전쟁이었다." },
+      { start: 35, end: 41, text: "이제 일어나라, 타르니쉬여, 죽은 자여, 그러나 살아 있는 자여." },
+      { start: 41, end: 43, text: "오래도록 잃어버린 종족의 부름이 우리 모두에게 들린다." },
+      { start: 43, end: 47, text: "황무지의 족장, 호아라 루우." },
+      { start: 47, end: 49, text: "언제나 빛나는 황금가면." },
+      { start: 49, end: 51, text: "죽음의 침상 동료, 피아." },
+      { start: 51, end: 53, text: "혐오스러운 똥 먹는 자." },
+      { start: 53, end: 57, text: "그리고 모든 것을 아는 기사, 기드온 오프니어...." },
+      { start: 57, end: 62, text: "그리고 또 한 명, 은총이 다시 한 번 내려 줄, 이름 없는 타르니쉬." },
+      { start: 62, end: 68, text: "안개를 건너 랜드 비트윈으로 향하라, 엘든링 앞에 서기 위해..." },
+      { start: 68, end: 71, text: "그리고 엘든 로드가 되라." }
     ];
     
     this.createUI();

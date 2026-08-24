@@ -147,13 +147,13 @@ export default class BloomPass {
   }
 
   initTweakPane() {
-    const folder = 'Bloom';
+    const folder = '블룸';
 
     this.debug.add(
       this.params,
       'strength',
       {
-        label: 'Strength',
+        label: '강도',
         min: 0,
         max: 5,
         step: 0.01,
@@ -165,7 +165,7 @@ export default class BloomPass {
       this.params,
       'radius',
       {
-        label: 'Radius',
+        label: '반경',
         min: 0,
         max: 3,
         step: 0.1,
@@ -177,7 +177,7 @@ export default class BloomPass {
       this.params,
       'threshold',
       {
-        label: 'Threshold',
+        label: '임계값',
         min: 0,
         max: 1,
         step: 0.01,
@@ -189,7 +189,7 @@ export default class BloomPass {
       this.params,
       'smoothing',
       {
-        label: 'Smoothing',
+        label: '스무딩',
         min: 0,
         max: 0.5,
         step: 0.01,
@@ -201,7 +201,7 @@ export default class BloomPass {
       this.params,
       'iterations',
       {
-        label: 'Iterations',
+        label: '반복 횟수',
         min: 1,
         max: 4,
         step: 1,
@@ -215,7 +215,7 @@ export default class BloomPass {
       { passes: totalPasses },
       'passes',
       {
-        label: 'Bloom Passes',
+        label: '블룸 패스 수',
         readonly: true,
       },
       folder,

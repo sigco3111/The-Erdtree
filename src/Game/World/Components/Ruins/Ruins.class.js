@@ -17,7 +17,7 @@ export default class Ruins {
       rotationY: options.rotationY ?? 1.57,
     };
 
-    this.debugFolder = options.debugFolder ?? 'Ruins';
+    this.debugFolder = options.debugFolder ?? '폐허';
 
     this.setup();
 
@@ -58,7 +58,7 @@ export default class Ruins {
       this.params,
       'scale',
       {
-        label: 'Scale',
+        label: '크기',
         min: 0.1,
         max: 5,
         step: 0.1,
@@ -73,7 +73,7 @@ export default class Ruins {
       this.params,
       'positionX',
       {
-        label: 'Position X',
+        label: '위치 X',
         min: -20,
         max: 20,
         step: 0.1,
@@ -88,7 +88,7 @@ export default class Ruins {
       this.params,
       'positionY',
       {
-        label: 'Position Y',
+        label: '위치 Y',
         min: -5,
         max: 5,
         step: 0.1,
@@ -103,7 +103,7 @@ export default class Ruins {
       this.params,
       'positionZ',
       {
-        label: 'Position Z',
+        label: '위치 Z',
         min: -20,
         max: 20,
         step: 0.1,
@@ -118,7 +118,7 @@ export default class Ruins {
       this.params,
       'rotationY',
       {
-        label: 'Rotation Y',
+        label: 'Y 회전',
         min: 0,
         max: 6.28,
         step: 0.01,

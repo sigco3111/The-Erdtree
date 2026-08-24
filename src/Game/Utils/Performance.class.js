@@ -81,12 +81,12 @@ export default class PerformanceMonitor {
 
     if (performance.memory) {
       this.debug.addMonitor(this.metrics, 'memory', {
-        label: 'Memory (MB)',
+        label: '메모리 (MB)',
       }, 'Performance');
     }
 
     this.debug.addSeparator('Performance');
 
-    this.debug.add(this.stats, 'showGraph', { label: 'Perf Graph' }, 'Performance');
+    this.debug.add(this.stats, 'showGraph', { label: '성능 그래프' }, 'Performance');
   }
 }
