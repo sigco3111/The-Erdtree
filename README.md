@@ -9,7 +9,7 @@
 [![GLSL](https://img.shields.io/badge/GLSL-Shaders-red)](https://www.khronos.org/opengl/wiki/Core_Language_(GLSL))
 [![Live Demo](https://img.shields.io/badge/GitHub%20Pages-Live%20Demo-brightgreen)](https://sigco3111.github.io/The-Erdtree/)
 
-**[🌳 라이브 데모 보기](https://sigco3111.github.io/The-Erdtree/)** *(모바일은 가로 모드 권장, 데스크탑 브라우저 최적화)*
+**[🌳 라이브 데모 보기](https://sigco3111.github.io/The-Erdtree/)** *(데스크탑 브라우저 최적화, 가로 1080px 이상 권장)*
 
 ---
 
